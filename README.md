@@ -160,6 +160,14 @@ It validates configuration, processes and analyzes documents, and includes a
 focused test suite that covers environment loading, validation, document
 processing, AI output generation, and Word report creation.
 
+The [Day 30: Advanced AI Application](./Week6/day-30/my-advanced-app/README.md)
+turns a topic or article into a blog post, five tweets, a LinkedIn post, and
+editorial insights using Flask and the Google Gemini API. It helps Kenyan
+digital marketing agencies and small-business marketing teams avoid researching
+a topic and rewriting it manually for each platform. The project includes URL
+fetching, input validation, API retries and model fallback, and a test suite.
+Try the [live Render demo](https://ai-content-pipeline-gfvi.onrender.com/).
+
 ## Repository structure
 
 ```text
@@ -230,12 +238,21 @@ AI-Masterclass-II/
     │   ├── render.yaml             # Render deployment configuration
     │   ├── requirements.txt        # Python dependencies
     │   └── README.md               # Setup and product overview
-    └── day-29/                     # Testing And Readability
-        ├── document_handler.py     # Configurable document processing and reporting
-        ├── test_document_handler.py # Environment, validation, AI, and report tests
-        ├── .env.example            # Document handler settings template
-        ├── requirements.txt        # Python dependencies
-        └── README.md               # Setup, testing, and usage overview
+    ├── day-29/                     # Testing And Readability
+    │   ├── document_handler.py     # Configurable document processing and reporting
+    │   ├── test_document_handler.py # Environment, validation, AI, and report tests
+    │   ├── .env.example            # Document handler settings template
+    │   ├── requirements.txt        # Python dependencies
+    │   └── README.md               # Setup, testing, and usage overview
+    └── day-30/                     # Advanced AI Application
+        └── my-advanced-app/
+            ├── app.py              # Flask web app and JSON API
+            ├── pipeline.py         # Gemini content-generation workflow
+            ├── templates/index.html # Content-generation dashboard
+            ├── tests/test_pipeline.py # Pipeline and API tests
+            ├── .env.example        # Gemini and server settings template
+            ├── requirements.txt    # Python dependencies
+            └── README.md           # Setup, testing, and live demo
 ```
 
 ## Getting started
