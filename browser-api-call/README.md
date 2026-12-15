@@ -82,3 +82,7 @@ The server forwards the request to REST Countries and returns JSON to the page.
 - REST Countries API v5 for current country information
 - API key loaded from a local `.env` file or environment variable
 - Handles blank searches, API errors, and connection failures
+
+## Auther
+
+Branham Simiyu
