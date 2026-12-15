@@ -1,7 +1,3 @@
-Here is the complete `README.md` for your **Travel Weather & GPS Intelligence Tool**, organized precisely in your requested order:
-
----
-
 # Travel Weather & GPS Intelligence Tool
 
 A Python application that combines OpenWeather geocoding and live weather data with demographic and geographic insights from the REST Countries API. It allows you to search for any city by name or exact GPS coordinates to generate a comprehensive travel weather intelligence report and export the results to JSON.
