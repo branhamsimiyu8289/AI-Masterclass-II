@@ -4,12 +4,16 @@ Country Info is a small browser app for looking up country details using the
 REST Countries API. Enter a country name to see its flag, common name, capital,
 region, and population.
 
-## Problem and solution
+## Problem
 
 Finding basic facts about a country can require manually browsing reference
-pages. This project provides a simple search page that retrieves and displays
-country information from the REST Countries v5 API. A local Python server makes
-the authenticated API request so the API key is not included in browser code.
+pages.
+
+## Solution
+
+This project provides a simple search page that retrieves and displays country
+information from the REST Countries v5 API. A local Python server makes the
+authenticated API request so the API key is not included in browser code.
 
 ## Requirements
 
