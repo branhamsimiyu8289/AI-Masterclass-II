@@ -167,7 +167,7 @@ digital marketing agencies and small-business marketing teams avoid researching
 a topic and rewriting it manually for each platform. The project includes URL
 fetching, input validation, API retries and model fallback, and a test suite.
 Try the 
-##[live Render demo](https://ai-content-pipeline-gfvi.onrender.com/).
+### [live Render demo](https://ai-content-pipeline-gfvi.onrender.com/).
 
 ## Repository structure
 
