@@ -4,6 +4,16 @@ A Python application that combines OpenWeather geocoding and live weather data w
 
 ---
 
+## Problem Solved
+
+Travelers and developers often need to gather location, weather, and country information from several different sources. Searching for a city, resolving GPS coordinates, checking live conditions, and finding relevant country details can require multiple tools and manually combining disconnected results.
+
+## Solution Provided
+
+This application provides a unified command-line workflow that resolves a city name or GPS coordinates, retrieves live weather data, enriches it with country demographics and geographic details, and presents the merged report in the terminal and as a JSON file.
+
+---
+
 ## Features
 
 * **Dual-Mode Lookup:** Search locations using city names (with support for multiple matching places and selection) or exact GPS coordinates (latitude and longitude).
