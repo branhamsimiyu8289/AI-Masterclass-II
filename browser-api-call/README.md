@@ -83,6 +83,6 @@ The server forwards the request to REST Countries and returns JSON to the page.
 - API key loaded from a local `.env` file or environment variable
 - Handles blank searches, API errors, and connection failures
 
-## Auther
+## Author
 
 Branham Simiyu
