@@ -5,6 +5,17 @@ professional Kenyan business emails from a topic you provide. For example, give
 it a topic like “follow up on an unpaid invoice” and it will return an email
 draft. Review the draft and replace any details or placeholders before sending.
 
+## Problem Solved
+
+Writing a professional Kenyan business email can take time, especially when you
+need the right tone and a clear, concise structure for different situations.
+
+## Solution Provided
+
+Gemini Email Drafter uses a command-line prompt or topic argument to generate a
+concise, warm, and professional Kenyan business email. It also provides clear
+errors when the API key is missing or when Gemini cannot respond.
+
 ## What you need
 
 - Python 3.10 or later
