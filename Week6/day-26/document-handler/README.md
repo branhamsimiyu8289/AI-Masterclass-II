@@ -1,24 +1,45 @@
 # Document Handler
 
-Run the script to perform the document tasks in sequence:
+The Document Handler is a Python utility for working with PDF and Word documents.
+It previews invoice text, analyzes supplier contracts with Gemini, generates a
+monthly sales report, and creates a searchable index of PDF invoices.
 
-- Print a text preview of `supplier_invoice.pdf`, if present.
-- Extract key contract details from `supplier_contract.pdf` using Gemini, if
-  present.
-- Create `november_report.docx`.
-- Index PDFs in the `invoices` folder into `invoice_index.csv`, if the folder is
-  present.
+## What It Does
 
-## Setup
+Running `document-handler.py` performs these tasks in sequence:
 
-From this directory, install the dependencies:
+- Opens `supplier_invoice.pdf`, prints its page count, and displays a 500-character
+  text preview when the file is present.
+- Reads `supplier_contract.pdf`, sends its text to Gemini, and prints the party
+  names, payment terms, delivery date, and penalties when the contract and a valid
+  API key are available.
+- Creates `november_report.docx`, a formatted Word report containing prepared-by
+  and date details, November sales totals, and a product sales table.
+- Reads every PDF in an `invoices` folder and writes `invoice_index.csv` with the
+  filename, page count, character count, and a short text preview for each file.
 
-```powershell
+The script skips optional PDF and folder tasks when their input files are missing.
+
+## Requirements
+
+- Python 3
+- Internet access for Gemini contract analysis
+- A Gemini API key for contract analysis
+
+Install the Python dependencies from this directory:
+
+```bash
 python -m pip install -r requirements.txt
 ```
 
-If `supplier_contract.pdf` is present, set `GEMINI_API_KEY` in your environment
-or in a `.env` file in the current directory:
+## Setup
+
+Place `supplier_invoice.pdf` and `supplier_contract.pdf` in this directory when
+you want to process them. To index multiple invoices, place the PDF files in an
+`invoices` folder in this directory.
+
+Set `GEMINI_API_KEY` in your environment or in a `.env` file only if
+`supplier_contract.pdf` is present:
 
 ```env
 GEMINI_API_KEY=your_api_key_here
@@ -26,12 +47,15 @@ GEMINI_API_KEY=your_api_key_here
 
 ## Run
 
-Place the invoice and contract PDFs, and optionally an `invoices` folder, in
-the current directory. Then run:
+```bash
+python document-handler.py
+```
+
+On Windows, the script can also be run with:
 
 ```powershell
 python .\document-handler.py
 ```
 
-Contract analysis tries the configured Gemini model list in order. The API key
-is required only when `supplier_contract.pdf` is present.
+Contract analysis tries each configured Gemini model in order until a request
+succeeds. A missing API key causes the contract task to stop with an error.
