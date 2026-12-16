@@ -2,6 +2,12 @@
 
 A command-line assistant that answers questions about a PDF using the Google Gemini API. Answers are grounded in the document and include page citations when the source text provides them.
 
+## What It Does
+
+This tool lets you chat with a PDF from the terminal. It loads a PDF, extracts the text from each page, sends only the document context and your question to Gemini, and returns a concise answer based on that PDF. It also keeps the last four questions and answers during an interactive session so follow-up questions can use the recent conversation context.
+
+For PDFs without extractable text, it uploads the PDF directly to Gemini when the file is 15 MB or smaller. For very large text PDFs, it keeps page 1 and prioritizes pages whose text best matches the question.
+
 ## Features
 
 - Extracts text page by page with `pypdf` and marks each section with `[Page N]` citations.
