@@ -1,7 +1,9 @@
 # AI Masterclass II: Automation and Automization
 
 This repository contains projects, coding exercises, and planning materials
-from **AI Masterclass II**, an AMERIX course. The projects explore how Python,
+from **AI Masterclass II**, an AMERIX course. 
+
+The projects explore how Python,
 APIs, web applications, and AI assistants can support information lookup,
 customer service, data entry, and other business workflows.
 
