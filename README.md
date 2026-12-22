@@ -5,7 +5,9 @@ from **AI Masterclass II**, an AMERIX course. The projects explore how Python,
 APIs, web applications, and AI assistants can support information lookup,
 customer service, data entry, and other business workflows.
 
-The repository is organized by course week and by standalone project. Each app
+The repository is organized by course week and by standalone project. 
+
+Each app
 is an independent learning project with its own dependencies and run
 instructions; there is no single command or dependency file for the entire
 repository.
