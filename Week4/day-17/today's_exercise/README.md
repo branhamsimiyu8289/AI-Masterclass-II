@@ -1,4 +1,4 @@
-# Kiambu Poultry Farm - Egg Production Manager & API
+# Egg Production Manager & API
 
 A real-world production logging system built with FastAPI to solve daily egg record-keeping and weekly reconciliation for a poultry farmer with three sheds in Kiambu, Kenya.
 
