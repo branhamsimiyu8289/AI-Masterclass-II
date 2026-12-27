@@ -5,7 +5,7 @@ professional Kenyan business emails from a topic you provide. For example, give
 it a topic like “follow up on an unpaid invoice” and it will return an email
 draft. Review the draft and replace any details or placeholders before sending.
 
-## Problem Solved
+## The problem 
 
 Writing a professional Kenyan business email can take time, especially when you
 need the right tone and a clear, concise structure for different situations.
