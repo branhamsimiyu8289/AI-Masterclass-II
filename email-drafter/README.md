@@ -3,7 +3,9 @@
 This command-line app uses Google's Gemini AI to draft concise, warm,
 professional Kenyan business emails from a topic you provide. For example, give
 it a topic like “follow up on an unpaid invoice” and it will return an email
-draft. Review the draft and replace any details or placeholders before sending.
+draft. 
+
+Review the draft and replace any details or placeholders before sending.
 
 ## The problem 
 
