@@ -1,6 +1,6 @@
 # AI Content Pipeline (`my-advanced-app`)
 
-**What it does:** Turns a topic or article into a blog post, five tweets, and a LinkedIn post.
+**What it does:** Turns a topic or article into a blog post, five tweets, a LinkedIn post, and a Facebook post.
 
 **Who it helps:** Kenyan digital marketing agencies and small-business marketing teams.
 
@@ -131,7 +131,8 @@ Runs the 4-step content pipeline for a topic or URL.
     "insights": { "core_thesis": "...", "key_points": ["..."] },
     "blog_post": "# Title\n...",
     "tweets": ["Tweet 1...", "Tweet 2...", "Tweet 3...", "Tweet 4...", "Tweet 5..."],
-    "linkedin_post": "..."
+    "linkedin_post": "...",
+    "facebook_post": "..."
   }
 }
 ```
