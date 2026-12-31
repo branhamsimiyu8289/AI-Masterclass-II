@@ -814,8 +814,9 @@ def generate_social_assets(
     """
     logger.info("Step 4 [generate_social_assets]: Generating 5 tweets, 1 LinkedIn post, and 1 Facebook post")
     system_instruction = (
-        "You are a senior social media strategist. Return valid JSON only, strictly "
-        "respecting platform character limits and requested post formatting."
+        "You are a senior social media strategist and copy editor. Return valid JSON only, "
+        "strictly respecting platform character limits, requested post formatting, "
+        "grammatical accuracy, and logical flow of thought."
     )
     hooks_text = "\n".join(f"- {h}" for h in insights.hooks)
     keywords_text = ", ".join(insights.keywords) or source.title
@@ -837,31 +838,61 @@ Return a JSON object with exactly three keys:
 1. "tweets": array of EXACTLY 5 completely standalone X/Twitter posts — NOT a thread.
    - These will be posted separately on a timeline about 30 minutes apart (0m, +30m, +60m, +90m, +120m).
    - CRITICAL: Every tweet MUST make complete sense on its own with zero context from the other four. Do NOT number them ("1/5", "Part 2"), do NOT reference previous/next tweets ("earlier", "next up", "as I said", "in the last post"), and vary the opening phrasing and hashtag angle across the 5 posts so they feel fresh when spaced out.
-   - Each post MUST be 240 to 280 characters long (including line breaks and spaces) — aiming for roughly 265-278 characters — and strictly NEVER exceed 280 characters.
+   - Each post should be roughly 210 to 270 characters long (including line breaks and spaces) and strictly NEVER exceed 280 characters — never clip words or break grammar just to chase an exact character count.
    - Every single tweet MUST follow this exact multi-line structure (use \\n\\n between every line/block):
-     1) A short incomplete opening line (2-4 words) setting up the list
+     1) A short opening line (2-5 words) setting up the list
      2) 4 short parallel bullet lines, each starting with "- " (separated by blank lines)
      3) One punchy contrast, consequence, or reality-check sentence (1 short sentence)
      4) One sharp closing reflection or takeaway sentence (1 short sentence)
      5) One single relevant hashtag at the bottom (no extra hashtags)
-   - Format reference (match this exact spacing, rhythm, and ~278-char length — adapt ALL wording to the topic; do NOT copy the reference topic or hashtag):
+   - GRAMMAR & PUNCTUATION (CRITICAL):
+     - Read lines 1, 2, and 3 together aloud as continuous English prose: they must form grammatically correct, natural sentences with zero awkward fragments, missing articles/prepositions, or mismatched verb forms.
+     - Keep ALL 4 bullets in identical grammatical form (strict parallelism: all "-ing" gerunds, all base verbs, or all noun phrases). Never mix forms across bullets.
+     - Punctuate the bullets as a real series (comma after bullets 1-3, "and" at the start of bullet 4) and match capitalization to your opening:
+       * Dependent-clause opening (e.g., "When you start", "If you ignore"): end bullet 4 with a comma and begin sentence 3 in LOWERCASE as the main clause completing that sentence.
+       * Complete-clause opening with a colon (e.g., "Most teams skip the basics:"): end bullet 4 with a period and begin sentence 3 as a capitalized standalone sentence with a smooth transition (e.g., "Then...", "Instead...", "Over time..."). Never place a colon directly between a verb and its object.
+   - FLOW OF THOUGHTS (CRITICAL):
+     - Build each tweet as one cohesive mini-argument, not disconnected lines:
+       1) Opening sets up one clear situation, choice, or mistake.
+       2) Bullets 1 to 4 progress logically (e.g., foundation to outcome, or step by step).
+       3) Sentence 3 expresses the direct consequence, tension, or contrast produced by those exact 4 bullets.
+       4) Sentence 4 resolves or deepens sentence 3 into a natural, earned takeaway.
+     - Before finalizing each tweet, mentally read it top-to-bottom as plain prose; if any line feels abrupt, repetitive, or ungrammatical, rewrite it.
+   - Format references (match this spacing, rhythm, grammar, and logical flow — adapt ALL wording to the topic, vary the opening style across the 5 tweets, and do NOT copy the reference topics or hashtags):
+     Example A (dependent-clause flow):
 When you start
 
-- focusing on your mission
+- focusing on your mission,
 
-- budgeting your income
+- budgeting your income,
 
-- limiting your expenses
+- limiting your expenses,
 
-- discovering your purpose
+- and discovering your purpose,
 
-You will be called stingy, selfish, broke, broken & an Amerix cult follower.
+people may call you stingy or selfish.
 
-When people praise you for being a "nice person," pause and reflect.
+When they praise you for being "nice," pause and reflect.
 
-#ManDay
+#Discipline
+     Example B (complete-clause + colon flow):
+Most teams skip the basics:
+
+- clean source data,
+
+- one clear thesis,
+
+- channel-specific tone,
+
+- and simple validation.
+
+Then they wonder why every post sounds generic.
+
+Strong process beats clever prompts every time.
+
+#ContentStrategy
    - Make each of the 5 tweets cover a distinct, self-contained angle from the brief/blog post (e.g., mindset shift, core strategy, common trap, practical habit, bold takeaway) with its own distinct opening line.
-   - Keep the bullet lines crisp (2-5 words each) so the full formatted tweet lands naturally between 240 and 280 characters with all blank lines and the trailing hashtag intact.
+   - Keep the bullet lines crisp (2-5 words each) without sacrificing natural phrasing so the full formatted tweet lands comfortably under 280 characters with all blank lines and the trailing hashtag intact.
 2. "linkedin_post": a single high-engagement LinkedIn post (150-250 words) with:
    - A punchy 1-2 line opening hook
    - Short scannable paragraphs or bullet points
